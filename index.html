@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://live.zwidgets.com/js-sdk/1.2/ZohoEmbededAppSDK.min.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <h1>Contact Management</h1>
+
+        <!-- Contact Summary -->
+        <div class="summary-container">
+
+            <div class="summary-card">
+                <h3>Total Contacts</h3>
+                <p id="total-contacts">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Accounts</h3>
+                <p id="total-accounts">0</p>
+            </div>
+
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="contact-search"
+                placeholder="Search contacts by name..."
+            >
+
+            <select id="account-filter">
+                <option value="">All Accounts</option>
+            </select>
+
+        </div>
+
+        <!-- Contact Table -->
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Contact Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Account Name</th>
+                    </tr>
+                </thead>
+
+                <tbody id="contact-table-body"></tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Contact Details Section -->
+        <div class="contact-details-container" id="contact-details">
+
+            <div class="details-header">
+                <h2>Contact Details</h2>
+                <p>Select a contact from the table to view or edit details.</p>
+            </div>
+
+            <div class="contact-form">
+
+                <div class="form-group">
+                    <label for="contact-name">Contact Name</label>
+                    <input type="text" id="contact-name" placeholder="Enter contact name">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" placeholder="Enter email address">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-phone">Phone</label>
+                    <input type="text" id="contact-phone" placeholder="Enter phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-mobile">Mobile</label>
+                    <input type="text" id="contact-mobile" placeholder="Enter mobile number">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-title">Title</label>
+                    <input type="text" id="contact-title" placeholder="Enter job title">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-department">Department</label>
+                    <input type="text" id="contact-department" placeholder="Enter department">
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="button" id="save-contact">Save Changes</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

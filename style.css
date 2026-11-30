@@ -1,0 +1,245 @@
+
+/* ==============================
+   GLOBAL STYLES
+================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 25px;
+    color: #26364a;
+    font-size: 28px;
+}
+
+/* ==============================
+   SUMMARY CARDS
+================================ */
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e1e5eb;
+}
+
+.summary-card h3 {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: #687386;
+}
+
+.summary-card p {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* ==============================
+   SEARCH AND FILTER
+================================ */
+
+.search-container {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.search-container input {
+    flex: 1;
+    min-width: 0;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #d5dbe3;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.search-container select {
+    min-width: 200px;
+}
+
+/* ==============================
+   CONTACT TABLE
+================================ */
+
+.table-container {
+    background: #fff;
+    border-radius: 8px;
+    overflow-x: auto;
+    border: 1px solid #e1e5eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 650px;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e8ebef;
+}
+
+th {
+    background: #f8fafc;
+    color: #526174;
+    font-size: 13px;
+}
+
+td {
+    font-size: 14px;
+}
+
+/* ==============================
+   CONTACT DETAILS CARD
+================================ */
+
+.contact-details-container {
+    max-width: 1200px;
+    margin-top: 25px;
+    padding: 25px;
+    background: #fff;
+    border: 1px solid #e1e5eb;
+    border-radius: 10px;
+}
+
+.details-header {
+    margin-bottom: 25px;
+}
+
+.details-header h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: #26364a;
+}
+
+.details-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #687386;
+}
+
+/* ==============================
+   CONTACT FORM
+================================ */
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #526174;
+}
+
+.form-group input {
+    width: 100%;
+    height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #d5dbe3;
+    border-radius: 6px;
+    font-size: 14px;
+    flex: none;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* ==============================
+   SAVE BUTTON
+================================ */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+#save-contact {
+    padding: 12px 22px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#save-contact:hover {
+    background: #1d4ed8;
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-container select {
+        width: 100%;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-details-container {
+        padding: 18px;
+    }
+}
